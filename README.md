@@ -8,7 +8,7 @@ A starter project for learning GitHub workflows with Claude Code.
 2. Make your changes
 3. Open a pull request
 
-## Contributers
+## Contributors
 
 - TOR-Co
 
